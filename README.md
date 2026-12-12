@@ -1,5 +1,7 @@
 # GROMACS trajectory and polymer-interface analysis
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Molecular interaction potentials](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/potentials.md) · [Mixture composition](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/mixtures.md)
+
 Legacy Fortran and shell tools for post-processing molecular-dynamics trajectories, with emphasis on polymer exposure at liquid interfaces.
 
 **Mongelli Labs:** [Scientific consulting, technical research, and scientific software](https://mongellilabs.wordpress.com/).
