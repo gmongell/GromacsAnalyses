@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite the repository and the exact revision you used. This citation identifies the archive. Credit original authors, contributors and vendors for the individual files you use.
+title: GROMACS trajectory and polymer-interface analysis
+type: software
+repository-code: https://github.com/gmongell/GromacsAnalyses
+authors:
+- family-names: Mongelli
+  given-names: Guy Francis
+  affiliation: Mongelli Labs
